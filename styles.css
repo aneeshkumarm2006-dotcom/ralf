@@ -784,7 +784,7 @@ body.nav-open .site-header{transform:none}
   transition:clip-path 1.2s var(--ease),transform 1.2s var(--ease),opacity 1.2s var(--ease)}
 /* the photo sits a touch oversized so it can drift inside the arch as the room
    passes through the view — script.js writes the vertical offset into --ry */
-.room-media img{transform:translateY(var(--ry,0px)) scale(1.08)}
+.room-media img{transform:translateY(var(--ry,0px)) scale(1.08);object-position:var(--obj-x,50%) 50%}
 .room-panel:hover .room-media{transform:scale(1.03)}
 
 /* The name, set along the dome. The viewBox is the same 4:5 as the plate, so its
